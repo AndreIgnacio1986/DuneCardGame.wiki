@@ -1,11 +1,11 @@
 # Working title #
 
-- **Target Audience:** 
-- **Game Type:** 
-- **Target Platforms:** 
-- **Genre:** 
-- **Number of Players:** 
-- **Projected Release Date:** 
+- **Target Audience: Dune series fans (books and films), strategic card game enthusiasts** 
+- **Game Type: Card game, Turn-based strategy** 
+- **Target Platforms: PC and Mobile Devices** 
+- **Genre: Strategy** 
+- **Number of Players: 1 vs 1** 
+- **Projected Release Date: 2027 January** 
 
 ## High Concept Statement ##
 > This should be one to three paragraphs that describe your game in a concise fashion. Remember, your goal 
