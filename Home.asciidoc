@@ -39,15 +39,13 @@ Unique Selling Points:
 
 - Deep thematic integration with the Dune universe.
 
-////
 ## Team Roles ##
-> Game Designer: [Name] – Responsible for gameplay balance, mechanics, and rule development.
-> Programmer/Developer: [Name] – Implements game logic, UI, and backend (if digital).
-> Artist/Illustrator: [Name] – Creates visual assets: cards, UI, battlefield, visual identity.
-> Sound Designer: [Name] – Produces sound effects and a desert-themed ambient soundtrack.
-> Project Manager/Product Owner: [Name] – Manages workflow, tasks, and timeline.
-> Writer/Narrative Designer: [Name] – Writes card text, lore, and maintains narrative consistency with Dune.
-////
+- Game Designer: Renan Gabriel – Responsible for gameplay balance, mechanics, and rule development.
+- Developer: Matheus Sadanori – Implements game logic, UI, and backend (if digital).
+- Artist/Illustrator: Renan Gabriel – Creates visual assets: cards, UI, battlefield, visual identity.
+// > Sound Designer: [Name] – Produces sound effects and a desert-themed ambient soundtrack.
+- Project Manager: André Ferreira – Manages workflow, tasks, and timeline.
+- Narrative Designer: Renan Gabriel – Writes card text, lore, and maintains narrative consistency with Dune.
 
 ## The Competition ##
 Direct Competitors:
