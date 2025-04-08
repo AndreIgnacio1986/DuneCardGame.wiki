@@ -1,4 +1,4 @@
-# Working title #
+# DUNE CARD GAME #
 
 - **Target Audience: Dune series fans (books and films), strategic card game enthusiasts** 
 - **Game Type: Card game, Turn-based strategy** 
@@ -8,33 +8,98 @@
 - **Projected Release Date: 2027 January** 
 
 ## High Concept Statement ##
-> This should be one to three paragraphs that describe your game in a concise fashion. Remember, your goal 
-> is to sell your vision to others. Make it compelling! It should answer:
-> - What does the player do? (interactivity) 
-> - Why do they do it? (player motivation) 
-> - Where does the player do it? (setting, story, narration) 
-> - What are the constraints on the player? (core mechanics) 
-> - What sort of emotion is this game trying to evoke in the player? (affect) 
-> - How is this game unique? What differentiates it from other games? (defining elements and 
-> competitive analysis)
+Dune Card Game is a turn-based strategy game where two opponents face off using custom-built decks inspired by the factions and characters from the Dune universe. Players take turns placing cards on the battlefield to gain military strength, activate special abilities, and collect the coveted spice — the most valuable resource in the universe. Every decision directly affects the outcome, where tactical dominance, efficient use of leaders, and spice management are key to victory.
+
+The game is set on the iconic planet Arrakis, a hostile desert filled with danger, politics, and war. Players choose to command a faction — such as House Atreides, House Harkonnen, the Fremen, or the Bene Gesserit — and use Unit, Leader, and Effect cards to build a unique strategy and challenge their opponent in intense, round-based combat.
+
+With a minimalist aesthetic but deep strategic mechanics, Dune Card Game aims to evoke tension, anticipation, and the satisfaction of a hard-earned victory. The progression system for Leader cards and the use of spice as both currency and score make this game stand out from other card games, offering a thematic and strategic experience like no other.
 
 ## Feature Set ##
-> Create a series of features for the game to support the high-concept statement. At this point the features 
-> should be written in a succinct manner, probably in a bulleted list. The details will be flushed out later. 
-> Highlight the features that are unique selling points for the game.
+🎴 Card Types: Leaders, Units, and Effect cards, each with distinct tactical purposes.
 
+♻️ Round and Strength System: Rounds are won by calculating total unit strength on the battlefield.
+
+🌶️ Spice System: Earn spice by successfully defeating enemy units; use it to evolve Leader cards.
+
+🔁 Leader Evolution: Leaders can level up from 1 to 5, gaining combat power and unique faction abilities.
+
+⚔️ Direct Combat System: Successful attacks reduce enemy health and yield spice rewards.
+
+🎲 Mulligan Phase: Players may redraw up to 2 cards at the start of each game.
+
+🏜️ Dune World Fidelity: Mechanics and design inspired by the lore of Frank Herbert’s Dune.
+
+💡 Short Yet Strategic Matches: Designed for quick matches with deep tactical decisions.
+
+Unique Selling Points:
+
+- Spice system as both resource and victory condition.
+
+- Real-time evolution of Leader cards during matches.
+
+- Deep thematic integration with the Dune universe.
+
+////
 ## Team Roles ##
-> Define the roles each team member will perform on the team.
+> Game Designer: [Name] – Responsible for gameplay balance, mechanics, and rule development.
+> Programmer/Developer: [Name] – Implements game logic, UI, and backend (if digital).
+> Artist/Illustrator: [Name] – Creates visual assets: cards, UI, battlefield, visual identity.
+> Sound Designer: [Name] – Produces sound effects and a desert-themed ambient soundtrack.
+> Project Manager/Product Owner: [Name] – Manages workflow, tasks, and timeline.
+> Writer/Narrative Designer: [Name] – Writes card text, lore, and maintains narrative consistency with Dune.
+////
 
 ## The Competition ##
-> What is the competition? Any other game mentioned in the pitch should be appropriately put down here. 
-> What is the number one competitor in its field? And how do you differentiate your game from the 
-> competition?
+Direct Competitors:
+
+Gwent (The Witcher) – Round-based strategy with a medieval aesthetic and bluff mechanics.
+
+Legends of Runeterra (Riot Games) – Turn-based strategy with card evolution and narrative focus.
+
+Hearthstone (Blizzard) – Fast-paced card game with mana-based mechanics and random effects.
+
+Our Differentiators:
+
+- Unique spice system that functions as both resource and score.
+
+- In-match Leader evolution system (level 1 to 5) with faction-based abilities.
+
+- Deep narrative and mechanical integration with the Dune universe.
 
 ## Innovation/Creativity ##
-> What is creative and/or innovative about your project across art, design, and programming.
+
+- Design: Dual-use spice system (resource and score) creates unique strategic tension.
+
+- Art: Visual style inspired by ancient glyphs, desert maps, and sci-fi minimalism.
+
+- Programming: Real-time card evolution system triggered by combat outcomes.
+
+- Narrative: Cards and effects closely tied to Dune lore, providing immersive storytelling.
 
 ## Scope Management ##
-> How are you limiting the scope of the game such that you will be able to accomplish your vision within the 
-> limitations of resources you have (time, talent, budget)? Provide a list of **“green light”, “yellow light”, and 
-> “red light”** features. You can also include a **timeline** here with tasks and milestones.
+🟢 Green Light (Essential and guaranteed):
+Core card types (Leader, Unit, Effect)
+
+Round-based combat and strength system
+
+Spice collection and score mechanic
+
+2 playable factions (Atreides and Harkonnen)
+
+🟡 Yellow Light (Desired but time-dependent):
+Full Leader progression up to level 5
+
+Weather or terrain effect cards
+
+Basic AI for single-player mode
+
+Tutorial mode
+
+🔴 Red Light (Stretch goals only):
+Online multiplayer
+
+Advanced combat animations and VFX
+
+4+ fully unique factions
+
+Deck customization and shop system
